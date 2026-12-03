@@ -1,6 +1,6 @@
 # BriefFlow
 
-**Turn a messy client brief into a production-ready plan — before it ever hits the Creative Studio canvas.**
+**Turn a messy client brief into a production-ready plan, before it ever hits the Creative Studio canvas.**
 
 Built for the HexCoded product-role assessment.
 
