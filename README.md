@@ -1,3 +1,5 @@
+[![CI](https://github.com/anishkaagarwal/BriefFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/anishkaagarwal/BriefFlow/actions/workflows/ci.yml)
+
 # BriefFlow
 
 **Turn a messy client brief into a production-ready plan, before it ever hits the Creative Studio canvas.**
